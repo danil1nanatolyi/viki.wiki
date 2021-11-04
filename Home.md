@@ -19,4 +19,4 @@
 ---
 ***3 Возможность добавления плагинов***
 ---
-https://app.diagrams.net
+!https://app.diagrams.net
