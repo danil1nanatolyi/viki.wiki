@@ -13,8 +13,6 @@
 1. *Настройки профиля*
 2. *Возможность регистрации и входа административную панель*
 3. *Возможность добавления плагинов*
-
-![](https://github.com/danil1nanatolyi/images/blob/main/admin%20gost.png?raw=true)
 ![](https://github.com/danil1nanatolyi/images.git)
 
 
